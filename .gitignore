@@ -1,0 +1,34 @@
+# Compiled class files
+target/
+*.class
+
+# Log files
+logs/
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# Sensitive files - DO NOT COMMIT
+application.properties
+*.properties
+!src/main/resources/application.properties.example
+
+# API keys and credentials
+.env
+*.key
+*.pem
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Reports (optional - uncomment if you want to keep locally only)
+# reports/

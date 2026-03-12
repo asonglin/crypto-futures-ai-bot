@@ -1,0 +1,22 @@
+# Etherscan API (free tier: 5 calls/sec)
+# Get your key at: https://etherscan.io/apis
+etherscan.api.key=YOUR_ETHERSCAN_API_KEY
+etherscan.api.base=https://api.etherscan.io/api
+
+# AI API (OpenAI compatible - hodlai/openai/etc)
+openai.api.key=YOUR_OPENAI_API_KEY
+openai.api.base=https://api.openai.com/v1
+openai.model=gpt-4
+
+# Database
+db.path=./data/tracker.db
+
+# Wallets to track (comma separated)
+wallets.tracked=0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045
+
+# Feishu webhook (optional)
+feishu.webhook.url=
+
+# Telegram Bot (optional)
+telegram.bot.token=
+telegram.chat.id=

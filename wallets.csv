@@ -1,0 +1,17 @@
+# Smart Money Wallets
+# Format: address,label,notes
+# Lines starting with # are comments
+
+# Vitalik Buterin
+0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045,Vitalik,Ethereum co-founder
+
+# Justin Sun
+0x3DdfA8eC3052539b6C9549F12cEA2C295cfF5296,Justin Sun,Tron founder
+
+# 0x_b1 (known whale)
+0x9B9647431632AF44be02ddd22477Ed94d14AacAa,0x_b1,Active DeFi whale
+
+# Wintermute
+0x0000000000000000000000000000000000000000,Wintermute,Market maker (placeholder - find real address)
+
+# Add more wallets here...
