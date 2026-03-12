@@ -24,11 +24,11 @@
 
 Need **custom futures/funding bots**, **whale or MEV monitoring**, or **exchange API work**? Reach out:
 
-| Channel | Contact |
-|---------|---------|
-| Email | jj.cunningham1129@gmail.com |
-| Telegram | [@jjcunningham](https://t.me/jjcunningham) |
-| GitHub | [Open an issue](https://github.com/asonglin/crypto-futures-ai-trading-bot/issues) |
+**For collaboration or development work:**
+
+- **GitHub** — [Open an issue](https://github.com/asonglin/crypto-futures-ai-trading-bot/issues)
+- **Telegram** — [@jjcunningham](https://t.me/jjcunningham)
+- **Email** — jj.cunningham1129@gmail.com
 
 ---
 
